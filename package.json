@@ -1,5 +1,5 @@
 {
-  "name": "bybit-mcp",
+  "name": "@iflow-mcp/bybit-mcp",
   "version": "0.2.0",
   "description": "A MCP server to interact with Bybit's API",
   "license": "MIT",
